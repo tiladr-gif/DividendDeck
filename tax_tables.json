@@ -4,7 +4,7 @@
   "source": "IRS Revenue Procedures — 2025 figures from Rev. Proc. 2024-40; 2024 figures from Rev. Proc. 2023-34",
   "last_updated": "2026-06-01",
   "next_update_due": "2026-11",
-  "verified_by": "[VERIFY before deploying — James]",
+  "verified_by": "[James 6/2/26]",
   "notes": [
     "All figures from IRS Revenue Procedures published annually (~Oct/Nov for the following tax year).",
     "NIIT thresholds (single/HoH = $200,000; MFJ = $250,000; MFS = $125,000) are statutorily fixed by 26 U.S.C. § 1411 — NOT in this file; they live in app code.",
